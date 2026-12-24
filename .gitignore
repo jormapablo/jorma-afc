@@ -1,0 +1,6 @@
+*.db
+*.key
+*.crt
+*.json
+venv/
+__pycache__/
